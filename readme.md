@@ -73,3 +73,5 @@ and `aplay -l` and pw-ctl only show a null sink (but the Pi is only connected to
 ethernet, not HDMI, and the audio jack is not enabled, so that may be okay).
 
 This is the current state, more to come...
+
+Minor update: even with a HDMI device plugged there is no device visible to Pipewire or Pulseaudio. It's only listed in `aplay -l`.
